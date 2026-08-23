@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://ch32qu8fhiwi8"]
+
+[ext_resource type="Texture2D" uid="uid://bds38hqqyttvg" path="res://backgroundimage-6.png.png" id="1_ak2if"]
+[ext_resource type="Script" uid="uid://creh3i6o07p74" path="res://title_screen.gd" id="1_ig5kc"]
+[ext_resource type="Texture2D" uid="uid://b5l2fg6w3y86q" path="res://backgroundimage-5.png.png" id="2_ig5kc"]
+
+[sub_resource type="FontVariation" id="FontVariation_vb0d8"]
+
+[node name="title screen" type="Node2D" unique_id=100950667]
+position = Vector2(3, 7)
+scale = Vector2(9.32, 1)
+script = ExtResource("1_ig5kc")
+
+[node name="background" type="TextureRect" parent="." unique_id=1480833058]
+texture_filter = 5
+offset_left = -0.32188845
+offset_top = -11.000001
+offset_right = 123.28326
+offset_bottom = 638.0
+scale = Vector2(0.99999994, 1.00481)
+texture = ExtResource("1_ak2if")
+
+[node name="main title" type="TextureRect" parent="." unique_id=2059350823]
+texture_filter = 1
+offset_left = 41.95279
+offset_top = -45.0
+offset_right = 80.5794
+offset_bottom = 267.0
+texture = ExtResource("2_ig5kc")
+
+[node name="start Button" type="Button" parent="." unique_id=1134671817]
+texture_filter = 1
+offset_left = 43.884117
+offset_top = 343.4957
+offset_right = 87.88412
+offset_bottom = 372.16052
+scale = Vector2(0.34825516, 1.7747847)
+pivot_offset = Vector2(16.41631, 20)
+size_flags_horizontal = 0
+size_flags_vertical = 2
+size_flags_stretch_ratio = 0.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 2.38)
+offset_transform_scale = Vector2(1, 2)
+offset_transform_pivot = Vector2(-1, -1)
+offset_transform_pivot_ratio = Vector2(300, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/h_separation = 4
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = SubResource("FontVariation_vb0d8")
+theme_override_font_sizes/font_size = 12
+text = "START"
+
+[node name="settingsButton3" type="Button" parent="." unique_id=1044879512]
+texture_filter = 1
+offset_left = 41.523605
+offset_top = 441.0
+offset_right = 105.523605
+offset_bottom = 466.0
+scale = Vector2(0.34825516, 1.7747847)
+pivot_offset = Vector2(16.41631, 20)
+size_flags_horizontal = 0
+size_flags_vertical = 2
+size_flags_stretch_ratio = 0.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 2.38)
+offset_transform_scale = Vector2(1, 2)
+offset_transform_pivot = Vector2(-1, -1)
+offset_transform_pivot_ratio = Vector2(300, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/h_separation = 4
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = SubResource("FontVariation_vb0d8")
+theme_override_font_sizes/font_size = 12
+text = "SETTINGS"
+
+[node name="quitButton2" type="Button" parent="." unique_id=1840993423]
+texture_filter = 1
+offset_left = 44.527897
+offset_top = 534.0
+offset_right = 88.52791
+offset_bottom = 559.0
+scale = Vector2(0.34825516, 1.7747847)
+pivot_offset = Vector2(16.41631, 20)
+size_flags_horizontal = 0
+size_flags_vertical = 2
+size_flags_stretch_ratio = 0.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 2.38)
+offset_transform_scale = Vector2(1, 2)
+offset_transform_pivot = Vector2(-1, -1)
+offset_transform_pivot_ratio = Vector2(300, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/h_separation = 4
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = SubResource("FontVariation_vb0d8")
+theme_override_font_sizes/font_size = 12
+text = "QUIT"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1889055804]
+offset_left = 87.017166
+offset_top = 229.0
+offset_right = 102.57512
+offset_bottom = 579.0
+
+[connection signal="pressed" from="start Button" to="." method="_on_start_button_pressed"]
